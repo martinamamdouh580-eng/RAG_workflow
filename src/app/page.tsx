@@ -220,7 +220,7 @@ const nodeTemplates = [
     type: 'inputNode' as const,
     label: '📝 Input Node',
     description: 'Enter your question',
-    defaultData: { value: 'What is this document about?' },
+    defaultData: { value: null },
     color: 'bg-blue-100 border-blue-400'
   },
   {

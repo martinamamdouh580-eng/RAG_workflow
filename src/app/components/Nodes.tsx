@@ -51,7 +51,7 @@ export function RAGNode({ data, id }: NodeProps<NodeData>) {
   };
 
   return (
-    <div className="bg-green-100 p-4 rounded-lg border-2 border-green-300 w-64">
+    <div className="bg-purple-100 p-4 rounded-lg border-2 border-purple-400 w-64">
       <Handle type="target" position={Position.Left} />
       <Handle type="source" position={Position.Right} />
       <h3 className="font-bold mb-2">📚 RAG Node</h3>
@@ -73,10 +73,10 @@ export function RAGNode({ data, id }: NodeProps<NodeData>) {
 
 export function OutputNode({ data }: NodeProps<NodeData>) {
   return (
-    <div className="bg-yellow-100 p-4 rounded-lg border-2 border-yellow-300 w-64">
+    <div className="bg-green-100 p-4 rounded-lg border-2 border-green-400 w-64">
       <Handle type="target" position={Position.Left} />
       <h3 className="font-bold mb-2">🤖 Output Node</h3>
-      <div className="min-h-32 p-3 bg-white rounded border whitespace-pre-wrap">
+      <div className="min-h-32 p-3  rounded border whitespace-pre-wrap">
         {data?.answer || "AI response will appear here..."}
       </div>
     </div>
